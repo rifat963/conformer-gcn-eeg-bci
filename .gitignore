@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# EEG experiment data / outputs (do not commit)
+*.edf
+*.bdf
+*.fif
+*.pth
+*.pt
+*.ckpt
+VEP-DATA/
+VEP-EDF/
+results/
+data/
