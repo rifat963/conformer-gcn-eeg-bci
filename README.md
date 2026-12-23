@@ -24,6 +24,8 @@ These two released notebooks cover the six-seed stability experiment and the exp
 
 [EEG Dataset for natural image recognition through Visual Stimuli, Version 2](https://data.mendeley.com/datasets/g9shp2gxhy/2) — Shamama Anwar, Nandan Tiwari, Vandana Bhattacharjee. DOI: [10.17632/g9shp2gxhy.2](https://doi.org/10.17632/g9shp2gxhy.2). License: CC BY 4.0.
 
+**Original dataset publication:** N. Tiwari, S. Anwar, and V. Bhattacharjee, “EEG dataset for natural image recognition through visual stimuli,” *Data in Brief*, vol. 60, article 111639, June 2025. DOI: [10.1016/j.dib.2025.111639](https://doi.org/10.1016/j.dib.2025.111639). Please cite both this data descriptor and the Version 2 repository when using the dataset.
+
 32 participants, 14 EEG channels, four classes; 6,100 segments derived from the recordings. Download and extract the EDF folders from the original dataset. Raw EEG recordings, participant records, questionnaires, and model checkpoints are not redistributed here.
 
 ## Running the notebooks
